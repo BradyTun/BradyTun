@@ -1,4 +1,4 @@
-# 03 / Ollama Copilot — A local-first LLM workspace
+# 03 / Ollama Copilot: A local-first LLM workspace
 
 **Scope:** Public full-stack application · [Source repository](https://github.com/BradyTun/Ollama-Copilot)
 
