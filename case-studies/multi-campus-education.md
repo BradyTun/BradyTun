@@ -1,4 +1,4 @@
-# 10 / Hysan Education — Technical leadership for a multi-campus system
+# 10 / Hysan Education: Technical leadership for a multi-campus system
 
 **Role:** Technical Lead · **Period:** August 2024 to November 2025 · **Scope:** Sanitized professional case study
 
