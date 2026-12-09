@@ -14,6 +14,8 @@ I care about resource efficiency, clear engineering trade-offs, and software tha
 
 ### Engineering in practice
 
+<img src="./assets/engineering-focus.svg" alt="Agentic AI, system architecture, production engineering and product engineering" width="100%"/>
+
 | Area | What I work on |
 | :--- | :--- |
 | **Agentic AI** | Model routing, context and prompt optimization, structured outputs, reliable automation, human-in-the-loop workflows |
@@ -22,6 +24,8 @@ I care about resource efficiency, clear engineering trade-offs, and software tha
 | **Product engineering** | End-to-end ownership, requirements refinement, technical leadership and commercial software delivery |
 
 ## Professional work
+
+<img src="./assets/professional-work.svg" alt="Professional work at Let's Tech Club, OSBAY and Hysan Education" width="100%"/>
 
 **Let's Tech Club · Founder & CEO**  
 Independently built and operate a production learning management platform serving approximately 1,000 registered users. Focused on resource-efficient architecture, database performance, testing and recoverability. [Visit platform](https://letstechclub.com)
@@ -36,6 +40,11 @@ Led a multidisciplinary team delivering education management software used acros
 
 A closer look at the decisions, trade-offs and operational practices behind my professional work.
 
+<div align="center">
+<a href="./case-studies/resource-efficient-lms.md"><img src="./assets/case-lms.svg" alt="Read case study 01: Resource-efficient learning platform" width="49%"/></a>
+<a href="./case-studies/reliable-agentic-automation.md"><img src="./assets/case-agentic.svg" alt="Read case study 02: Reliable, lightweight agentic automation" width="49%"/></a>
+</div>
+
 | Case study | Engineering focus |
 | :--- | :--- |
 | [01 · Resource-efficient learning platform](./case-studies/resource-efficient-lms.md) | Monolithic architecture, PostgreSQL optimization, monitoring, CI/CD and recoverability |
@@ -44,6 +53,8 @@ A closer look at the decisions, trade-offs and operational practices behind my p
 The studies distinguish implemented practices from proposed improvements and use simplified architecture diagrams. Confidential implementation details and unverified performance figures are intentionally omitted.
 
 ## Selected public work
+
+<img src="./assets/public-work.svg" alt="Local AI, rule engines, backend systems, product workflows and IoT integration" width="100%"/>
 
 | Project | Engineering focus |
 | :--- | :--- |
@@ -71,6 +82,8 @@ Some commercial projects are private; the repositories above represent selected 
 > Start with the problem. Choose the simplest architecture that meets the requirements. Measure before optimizing. Build for failure, and keep ownership beyond deployment.
 
 **Currently open to full-time remote software engineering opportunities with international teams.**
+
+<a href="mailto:kyawkokotun888@gmail.com"><img src="./assets/availability.svg" alt="Open to meaningful engineering work — let's connect" width="100%"/></a>
 
 <div align="center">
 
