@@ -38,7 +38,7 @@ Led a multidisciplinary team delivering education management software used acros
 
 ## Engineering case studies
 
-A closer look at the decisions, trade-offs and operational practices behind my professional work.
+A closer look at the decisions, trade-offs and operational practices behind my professional work and public engineering projects.
 
 <div align="center">
 <a href="./case-studies/resource-efficient-lms.md"><img src="./assets/case-lms.svg" alt="Read case study 01: Resource-efficient learning platform" width="49%"/></a>
@@ -49,20 +49,30 @@ A closer look at the decisions, trade-offs and operational practices behind my p
 | :--- | :--- |
 | [01 · Resource-efficient learning platform](./case-studies/resource-efficient-lms.md) | Monolithic architecture, PostgreSQL optimization, monitoring, CI/CD and recoverability |
 | [02 · Reliable, lightweight agentic automation](./case-studies/reliable-agentic-automation.md) | Stateless services, model routing, context optimization, structured outputs and human-in-the-loop design |
+| [03 · Ollama Copilot](./case-studies/ollama-copilot.md) | Local LLM streaming, persistence and rendering |
+| [04 · Let's Tech Project Planning App](./case-studies/project-planning-platform.md) | Domain modeling, role-specific workflows and shared stakeholder integrity |
+| [05 · Deterministic recommendation engine](./case-studies/deterministic-recommendation-engine.md) | Rule-based decisions, constraints, contracts and tests |
+| [06 · Two rapid AI-agent e-commerce builds](./case-studies/rapid-agentic-commerce.md) | Agentic implementation, transactional checkout and documented verification |
+| [07 · Cafe management system](./case-studies/commercial-cafe-management.md) | Real-time ordering, permissions and offline-capable operations |
+| [08 · RetailOps](./case-studies/retail-transaction-integrity.md) | Tenant isolation, retry-safe checkout and transactional concerns |
+| [09 · Sabai Job](./case-studies/cross-border-recruitment.md) | Marketplace product engineering and technical direction |
+| [10 · Hysan Education](./case-studies/multi-campus-education.md) | Requirements refinement, team leadership and multi-campus delivery |
 
 The studies distinguish implemented practices from proposed improvements and use simplified architecture diagrams. Confidential implementation details and unverified performance figures are intentionally omitted.
 
 ## Selected public work
 
-<img src="./assets/public-work.svg" alt="Local AI, rule engines, backend systems, product workflows and IoT integration" width="100%"/>
+<img src="./assets/public-work.svg" alt="Five selected projects: Ollama Copilot, Let's Tech Project Planning App, Sage &amp; Glow, YellowByte Commerce and E-commerce Platform" width="100%"/>
 
-| Project | Engineering focus |
-| :--- | :--- |
-| [Ollama Copilot](https://github.com/BradyTun/Ollama-Copilot) | Local LLM integration, streaming responses and persistent conversations |
-| [Skincare Recommendation System](https://github.com/BradyTun/Skincare-Recommendation-System) | Deterministic recommendation engine, shared contracts and isolated business logic |
-| [WHERE Backend](https://github.com/BradyTun/WHERE-BACKEND) | Modular FastAPI architecture, async data access and matching workflows |
-| [Let's Tech Project Planning App](https://github.com/BradyTun/Let-s-Tech-Project-Planning-App) | Multi-role workflows, program management and documented APIs |
-| [Museum Automation](https://github.com/BradyTun/museum-automation) | IoT, robotics and hardware-software integration |
+| Project | Engineering focus | Case study |
+| :--- | :--- | :--- |
+| [Ollama Copilot](https://github.com/BradyTun/Ollama-Copilot) | Local LLM integration, streaming responses and persistent conversations | [Read](./case-studies/ollama-copilot.md) |
+| [Let's Tech Project Planning App](https://github.com/BradyTun/Let-s-Tech-Project-Planning-App) | Multi-role workflows, program management and documented APIs | [Read](./case-studies/project-planning-platform.md) |
+| [Skincare Recommendation System](https://github.com/BradyTun/Skincare-Recommendation-System) | Deterministic recommendation engine, shared contracts and isolated business logic | [Read](./case-studies/deterministic-recommendation-engine.md) |
+| [YellowByte Commerce](https://github.com/BradyTun/e-commerce-Yellow-Byte) | Full-stack commerce, idempotent checkout, operational admin and deployment assets | [Read](./case-studies/rapid-agentic-commerce.md) |
+| [E-commerce Platform](https://github.com/BradyTun/E-commerce-Demo) | Full-stack commerce, transactional orders, sales reporting and documented verification | [Read](./case-studies/rapid-agentic-commerce.md) |
+
+**Rapid agentic engineering:** I built two full-stack e-commerce platforms with AI coding agents in under an hour (author-reported development time). Both include substantial customer and administrator workflows, documented setup and verification. See the [comparative case study](./case-studies/rapid-agentic-commerce.md) for test evidence, scope and remaining production requirements.
 
 Some commercial projects are private; the repositories above represent selected public work and experiments.
 
