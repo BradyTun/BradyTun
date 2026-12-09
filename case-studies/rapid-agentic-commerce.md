@@ -1,4 +1,4 @@
-# 06 / Two e-commerce platforms — Rapid development with AI coding agents
+# 06 / Two e-commerce platforms: Rapid development with AI coding agents
 
 **Scope:** Two public full-stack builds · **Reported development time:** Under one hour (author-reported; exact timing boundaries and whether measured separately or together have not been independently established).
 
