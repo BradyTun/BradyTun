@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-header.svg" alt="Kyaw Ko Ko Tun — Software Engineer and Product Builder" width="100%"/>
+<img src="./assets/profile-header.svg" alt="Kyaw Ko Ko Tun: Software Engineer and Product Builder" width="100%"/>
 
 [**Portfolio**](https://kyawkokotun.com) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/kyawkokotun/) &nbsp;·&nbsp; [**Let's Tech Club**](https://letstechclub.com) &nbsp;·&nbsp; [**Email**](mailto:kyawkokotun888@gmail.com)
 
@@ -93,7 +93,7 @@ Some commercial projects are private; the repositories above represent selected 
 
 **Currently open to full-time remote software engineering opportunities with international teams.**
 
-<a href="mailto:kyawkokotun888@gmail.com"><img src="./assets/availability.svg" alt="Open to meaningful engineering work — let's connect" width="100%"/></a>
+<a href="mailto:kyawkokotun888@gmail.com"><img src="./assets/availability.svg" alt="Open to meaningful engineering work: let's connect" width="100%"/></a>
 
 <div align="center">
 
