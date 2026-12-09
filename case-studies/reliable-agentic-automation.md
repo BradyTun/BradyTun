@@ -1,4 +1,4 @@
-# Engineering case study 02 — Reliable, lightweight agentic automation
+# Engineering case study 02: Reliable, lightweight agentic automation
 
 **Role:** Senior Software Engineer · **Domain:** AI-powered business workflow automation · **Scope:** Sanitized engineering case study
 
