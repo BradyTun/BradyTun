@@ -1,4 +1,4 @@
-# 04 / Let's Tech Project Planning App — Modeling a multi-role workflow
+# 04 / Let's Tech Project Planning App: Modeling a multi-role workflow
 
 **Scope:** Public application · [Source repository](https://github.com/BradyTun/Let-s-Tech-Project-Planning-App)
 
