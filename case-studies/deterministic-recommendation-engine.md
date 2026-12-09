@@ -1,4 +1,4 @@
-# 05 / Sage & Glow — Explainable deterministic recommendations
+# 05 / Sage & Glow: Explainable deterministic recommendations
 
 **Scope:** Public software demonstration · [Source repository](https://github.com/BradyTun/Skincare-Recommendation-System)
 
