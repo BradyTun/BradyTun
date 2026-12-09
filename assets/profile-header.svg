@@ -4,6 +4,8 @@
   <rect width="1040" height="252" rx="14" fill="#1B1D20"/>
   <rect x="1" y="1" width="1038" height="250" rx="13" fill="none" stroke="#424447"/>
   <path d="M48 40H96" stroke="#F26A52" stroke-width="4" stroke-linecap="round"/>
+  <style>@media(prefers-reduced-motion:reduce){.motion{display:none}}</style>
+  <path class="motion" d="M104 40H150" stroke="#F26A52" stroke-width="1.5" stroke-linecap="round" opacity=".25"><animate attributeName="opacity" values=".15;.8;.15" dur="5s" repeatCount="indefinite"/></path>
   <text x="48" y="67" fill="#B7BABE" font-size="14" font-family="monospace" letter-spacing="2">BRADYTUN / ENGINEERING</text>
   <text x="45" y="132" fill="#F7F2E9" font-size="56" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="-2">Kyaw Ko Ko Tun</text>
   <text x="48" y="172" fill="#DBD6CE" font-size="22" font-family="Arial, Helvetica, sans-serif">Software Engineer · Product Builder</text>
