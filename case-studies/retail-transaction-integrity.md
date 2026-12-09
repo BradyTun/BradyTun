@@ -1,4 +1,4 @@
-# 08 / RetailOps — Transaction-oriented retail engineering
+# 08 / RetailOps: Transaction-oriented retail engineering
 
 **Scope:** Additional engineering experience · **Disclosure:** Sanitized project summary; source code and operational information are not published here.
 
