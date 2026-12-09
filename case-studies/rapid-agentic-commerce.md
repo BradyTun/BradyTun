@@ -46,9 +46,9 @@ This diagram represents a practical interpretation of the documented workflow, n
 
 ## Evidence
 
-- [YellowByte implementation progress](https://github.com/BradyTun/e-commerce-Yellow-Byte/blob/master/docs/PROGRESS.md): reports 19 tests, customer/admin smoke flows, builds and documented deployment assets.
-- [E-commerce project status](https://github.com/BradyTun/E-commerce-Demo/blob/master/docs/PROJECT_STATUS.md): records 18 tests, migration and seed checks, smoke testing, and 30 OpenAPI paths responding through the proxy.
-- [E-commerce decision records](https://github.com/BradyTun/E-commerce-Demo/blob/master/docs/DECISIONS.md): documents authorization, transactional checkout, reset-token handling, historical order snapshots and reporting decisions.
+- [YellowByte implementation progress](https://github.com/BradyTun/e-commerce-Yellow-Byte/blob/main/docs/PROGRESS.md): reports 19 tests, customer/admin smoke flows, builds and documented deployment assets.
+- [E-commerce project status](https://github.com/BradyTun/E-commerce-Demo/blob/main/docs/PROJECT_STATUS.md): records 18 tests, migration and seed checks, smoke testing, and 30 OpenAPI paths responding through the proxy.
+- [E-commerce decision records](https://github.com/BradyTun/E-commerce-Demo/blob/main/docs/DECISIONS.md): documents authorization, transactional checkout, reset-token handling, historical order snapshots and reporting decisions.
 
 ## Boundaries and lessons
 
