@@ -1,8 +1,10 @@
 # 05 / Sage & Glow: Explainable deterministic recommendations
 
-**Scope:** Public software demonstration · [Source repository](https://github.com/BradyTun/Skincare-Recommendation-System)
+**Scope:** Educational demo presented to my students at Let's Tech Club · [Source repository](https://github.com/BradyTun/Skincare-Recommendation-System)
 
 ## Problem
+
+I created this project as a teaching demonstration for my students at Let's Tech Club, not as a commercial skincare product. It illustrates how a full-stack application can separate deterministic business logic from its interface and data layers.
 
 Recommendation systems need predictable behavior when user constraints are important. Rather than delegating the core selection process to a generative model, this project implements a deterministic rule engine with explicit exclusions, explainable scoring and a constrained result.
 
