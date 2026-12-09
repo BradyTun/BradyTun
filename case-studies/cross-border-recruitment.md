@@ -1,4 +1,4 @@
-# 09 / Sabai Job — Building a cross-border recruitment product
+# 09 / Sabai Job: Building a cross-border recruitment product
 
 **Role:** Startup CTO, engineering and product · **Period:** November 2024 to January 2026 · [Public portfolio](https://kyawkokotun.com)
 
