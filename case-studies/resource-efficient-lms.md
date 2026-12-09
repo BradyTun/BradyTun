@@ -1,4 +1,4 @@
-# Engineering case study 01 — Operating a resource-efficient learning platform
+# Engineering case study 01: Operating a resource-efficient learning platform
 
 **Role:** Founder & hands-on software engineer · **Platform:** [Let's Tech Club](https://letstechclub.com) · **Status:** Production
 
