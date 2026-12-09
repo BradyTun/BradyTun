@@ -51,7 +51,7 @@ A closer look at the decisions, trade-offs and operational practices behind my p
 | [02 · Reliable, lightweight agentic automation](./case-studies/reliable-agentic-automation.md) | Stateless services, model routing, context optimization, structured outputs and human-in-the-loop design |
 | [03 · Ollama Copilot](./case-studies/ollama-copilot.md) | Local LLM streaming, persistence and rendering |
 | [04 · Let's Tech Project Planning App](./case-studies/project-planning-platform.md) | Domain modeling, role-specific workflows and shared stakeholder integrity |
-| [05 · Deterministic recommendation engine](./case-studies/deterministic-recommendation-engine.md) | Rule-based decisions, constraints, contracts and tests |
+| [05 · Deterministic recommendation engine](./case-studies/deterministic-recommendation-engine.md) | Teaching demonstration of rule-based decisions, constraints, contracts and tests |
 | [06 · Two rapid AI-agent e-commerce builds](./case-studies/rapid-agentic-commerce.md) | Agentic implementation, transactional checkout and documented verification |
 | [07 · Cafe management system](./case-studies/commercial-cafe-management.md) | Real-time ordering, permissions and offline-capable operations |
 | [08 · RetailOps](./case-studies/retail-transaction-integrity.md) | Tenant isolation, retry-safe checkout and transactional concerns |
@@ -68,7 +68,7 @@ The studies distinguish implemented practices from proposed improvements and use
 | :--- | :--- | :--- |
 | [Ollama Copilot](https://github.com/BradyTun/Ollama-Copilot) | Local LLM integration, streaming responses and persistent conversations | [Read](./case-studies/ollama-copilot.md) |
 | [Let's Tech Project Planning App](https://github.com/BradyTun/Let-s-Tech-Project-Planning-App) | Multi-role workflows, program management and documented APIs | [Read](./case-studies/project-planning-platform.md) |
-| [Skincare Recommendation System](https://github.com/BradyTun/Skincare-Recommendation-System) | Deterministic recommendation engine, shared contracts and isolated business logic | [Read](./case-studies/deterministic-recommendation-engine.md) |
+| [Skincare Recommendation System](https://github.com/BradyTun/Skincare-Recommendation-System) | Teaching demo presented to my students at Let's Tech Club, showcasing deterministic recommendation logic, shared contracts and isolated business logic | [Read](./case-studies/deterministic-recommendation-engine.md) |
 | [YellowByte Commerce](https://github.com/BradyTun/e-commerce-Yellow-Byte) | Full-stack commerce, idempotent checkout, operational admin and deployment assets | [Read](./case-studies/rapid-agentic-commerce.md) |
 | [E-commerce Platform](https://github.com/BradyTun/E-commerce-Demo) | Full-stack commerce, transactional orders, sales reporting and documented verification | [Read](./case-studies/rapid-agentic-commerce.md) |
 
