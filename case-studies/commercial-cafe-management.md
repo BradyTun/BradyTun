@@ -1,4 +1,4 @@
-# 07 / Cafe management — Real-time ordering and offline-capable operations
+# 07 / Cafe management: Real-time ordering and offline-capable operations
 
 **Scope:** Commercial product engineering · **Disclosure:** High-level description; client code, data and infrastructure details omitted.
 
