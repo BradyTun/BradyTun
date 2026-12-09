@@ -32,6 +32,17 @@ Owned an AI-powered lead discovery and automation project with a centralized das
 **Hysan Education · Former Technical Lead**  
 Led a multidisciplinary team delivering education management software used across five or more campuses.
 
+## Engineering case studies
+
+A closer look at the decisions, trade-offs and operational practices behind my professional work.
+
+| Case study | Engineering focus |
+| :--- | :--- |
+| [01 · Resource-efficient learning platform](./case-studies/resource-efficient-lms.md) | Monolithic architecture, PostgreSQL optimization, monitoring, CI/CD and recoverability |
+| [02 · Reliable, lightweight agentic automation](./case-studies/reliable-agentic-automation.md) | Stateless services, model routing, context optimization, structured outputs and human-in-the-loop design |
+
+The studies distinguish implemented practices from proposed improvements and use simplified architecture diagrams. Confidential implementation details and unverified performance figures are intentionally omitted.
+
 ## Selected public work
 
 | Project | Engineering focus |
