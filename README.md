@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/studio-hero-v4.svg" width="100%" alt="Brady in a black hoodie, working at his laptop in a pixel-art night studio. Available for remote work."/>
+<img src="./assets/cape-hero-v5.svg" width="100%" alt="Brady in a black hoodie and flowing red cape, flying above a pixel-art city. Available for remote work."/>
 
 [Portfolio](https://kyawkokotun.com) · [LinkedIn](https://www.linkedin.com/in/kyawkokotun/) · [Let's Tech Club](https://letstechclub.com) · [Email](mailto:kyawkokotun888@gmail.com)
 
@@ -44,7 +44,7 @@ An agent that chooses its next research action based on earlier outcomes. Approv
 
 ## 04 / Project arcade
 
-<img src="./assets/project-flight-v4.svg" width="100%" alt="Brady flying a pixel-art propeller plane through moving clouds"/>
+<img src="./assets/project-discovery-flight-v5.svg" width="100%" alt="Brady piloting a foreground plane through six scrolling project landmarks, with project names in a separate flight log"/>
 
 <div align="center">
 <a href="./case-studies/resource-efficient-lms.md"><img src="./assets/case-lms.svg" alt="Resource-efficient learning platform" width="49%"/></a>
