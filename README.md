@@ -8,7 +8,7 @@
 
 ## 01 / Latest build
 
-<a href="https://github.com/BradyTun/Agentic-Lead-Scraper"><img src="./assets/scraper-feature-v2.svg" width="100%" alt="Brady's Scraper — adaptive B2B lead research workspace"/></a>
+<a href="https://github.com/BradyTun/Agentic-Lead-Scraper"><img src="./assets/scraper-feature-v3.svg" width="100%" alt="My AI-powered Leads Discovery Agent — adaptive B2B lead research workspace"/></a>
 
 An agent that chooses its next research action based on earlier outcomes. Approved customer profiles, evidence-backed qualification, model selection, campaign budgets and traceable decisions.
 
