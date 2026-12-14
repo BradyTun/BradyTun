@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/studio-hero-v3.svg" width="100%" alt="Brady in a purple hoodie, working at his laptop in a pixel-art night studio. Available for remote work."/>
+<img src="./assets/studio-hero-v4.svg" width="100%" alt="Brady in a black hoodie, working at his laptop in a pixel-art night studio. Available for remote work."/>
 
 [Portfolio](https://kyawkokotun.com) · [LinkedIn](https://www.linkedin.com/in/kyawkokotun/) · [Let's Tech Club](https://letstechclub.com) · [Email](mailto:kyawkokotun888@gmail.com)
 
@@ -16,7 +16,7 @@ An agent that chooses its next research action based on earlier outcomes. Approv
 
 ## 02 / Engineering toolkit
 
-<img src="./assets/skill-run-v3.svg" width="100%" alt="Animated hoodie developer running through AI, API, database and shipping checkpoints"/>
+<img src="./assets/skill-jump-v4.svg" width="100%" alt="Black hoodie developer jumping between AI, API, database and deployment platforms"/>
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=ts,js,py,go,react,nextjs,nodejs,django,fastapi,postgres,redis,docker,linux,git&amp;perline=7" alt="Languages, application frameworks and infrastructure"/>
@@ -44,7 +44,7 @@ An agent that chooses its next research action based on earlier outcomes. Approv
 
 ## 04 / Project arcade
 
-<img src="./assets/project-jump-v3.svg" width="100%" alt="Animated pixel developer jumping across idea, build, test and ship platforms"/>
+<img src="./assets/project-flight-v4.svg" width="100%" alt="Brady flying a pixel-art propeller plane through moving clouds"/>
 
 <div align="center">
 <a href="./case-studies/resource-efficient-lms.md"><img src="./assets/case-lms.svg" alt="Resource-efficient learning platform" width="49%"/></a>
@@ -105,7 +105,7 @@ Two full-stack e-commerce platforms built with AI coding agents in under an hour
 
 **Open to full-time remote software engineering opportunities with international teams.**
 
-<a href="mailto:kyawkokotun888@gmail.com"><img src="./assets/save-point-v3.svg" width="100%" alt="Animated save point: open to meaningful engineering work"/></a>
+<a href="mailto:kyawkokotun888@gmail.com"><img src="./assets/save-point-v4.svg" width="100%" alt="Animated save point: open to meaningful engineering work"/></a>
 
 <div align="center">
 
