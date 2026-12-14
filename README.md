@@ -1,49 +1,65 @@
 <div align="center">
 
-<img src="./assets/profile-header.svg" alt="Kyaw Ko Ko Tun: Software Engineer and Product Builder" width="100%"/>
+<img src="./assets/pixel-hero-v2.svg" width="100%" alt="Brady — software engineer, founder and product builder. Available for remote work."/>
 
-[**Portfolio**](https://kyawkokotun.com) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/kyawkokotun/) &nbsp;·&nbsp; [**Let's Tech Club**](https://letstechclub.com) &nbsp;·&nbsp; [**Email**](mailto:kyawkokotun888@gmail.com)
+[Portfolio](https://kyawkokotun.com) · [LinkedIn](https://www.linkedin.com/in/kyawkokotun/) · [Let's Tech Club](https://letstechclub.com) · [Email](mailto:kyawkokotun888@gmail.com)
 
 </div>
 
-## Building systems that earn their complexity.
+## 01 / Latest build
 
-I'm Brady, a full-stack software engineer and founder based in Myanmar. I work across system architecture, agentic AI, and product engineering, taking software from ambiguous requirements to production.
+<a href="https://github.com/BradyTun/Agentic-Lead-Scraper"><img src="./assets/scraper-feature-v2.svg" width="100%" alt="Brady's Scraper — adaptive B2B lead research workspace"/></a>
 
-I care about resource efficiency, clear engineering trade-offs, and software that solves meaningful business problems.
+An agent that chooses its next research action based on earlier outcomes. Approved customer profiles, evidence-backed qualification, model selection, campaign budgets and traceable decisions.
 
-### Engineering in practice
+[Explore repository →](https://github.com/BradyTun/Agentic-Lead-Scraper) · [Architecture →](https://github.com/BradyTun/Agentic-Lead-Scraper/blob/main/ARCHITECTURE.md)
 
-<img src="./assets/engineering-focus.svg" alt="Agentic AI, system architecture, production engineering and product engineering" width="100%"/>
+## 02 / Engineering toolkit
 
-| Area | What I work on |
-| :--- | :--- |
-| **Agentic AI** | Model routing, context and prompt optimization, structured outputs, reliable automation, human-in-the-loop workflows |
-| **System architecture** | Modular monoliths, stateless services, API design, relational data modeling and database optimization |
-| **Production engineering** | Containerized deployments, CI/CD, browser and smoke testing, monitoring and off-site backups |
-| **Product engineering** | End-to-end ownership, requirements refinement, technical leadership and commercial software delivery |
-
-## Professional work
-
-<img src="./assets/professional-work.svg" alt="Professional work at Let's Tech Club, OSBAY and Hysan Education" width="100%"/>
-
-**Let's Tech Club · Founder & CEO**  
-Independently built and operate a production learning management platform serving approximately 1,000 registered users. Focused on resource-efficient architecture, database performance, testing and recoverability. [Visit platform](https://letstechclub.com)
-
-**OSBAY · Former Senior Software Engineer**  
-Owned an AI-powered lead discovery and automation project with a centralized dashboard. Worked on agent reliability, token efficiency, lightweight architecture and downstream integrations.
-
-**Hysan Education · Former Technical Lead**  
-Led a multidisciplinary team delivering education management software used across five or more campuses.
-
-## Engineering case studies
-
-A closer look at the decisions, trade-offs and operational practices behind my professional work and public engineering projects.
+<img src="./assets/engineering-focus.svg" width="100%" alt="Agentic AI, architecture, production engineering and product engineering"/>
 
 <div align="center">
-<a href="./case-studies/resource-efficient-lms.md"><img src="./assets/case-lms.svg" alt="Read case study 01: Resource-efficient learning platform" width="49%"/></a>
-<a href="./case-studies/reliable-agentic-automation.md"><img src="./assets/case-agentic.svg" alt="Read case study 02: Reliable, lightweight agentic automation" width="49%"/></a>
+<img src="https://skillicons.dev/icons?i=ts,js,py,go,react,nextjs,nodejs,django,fastapi,postgres,redis,docker,linux,git&amp;perline=7" alt="Languages, application frameworks and infrastructure"/>
 </div>
+
+<details>
+<summary>Explore engineering focus</summary>
+
+| Area | Focus |
+| :--- | :--- |
+| Agentic AI | Model routing, structured outputs, context optimization, human-in-the-loop workflows |
+| Architecture | Modular monoliths, stateless services, API design, relational modeling |
+| Production | CI/CD, database optimization, browser testing, monitoring, backups |
+| Product | End-to-end ownership, technical leadership, commercial delivery |
+
+</details>
+
+## 03 / Experience
+
+| Role | Selected impact |
+| :--- | :--- |
+| **Founder & CEO · [Let's Tech Club](https://letstechclub.com)** | Built and operate a production LMS serving approximately 1,000 registered users. |
+| **Former Senior Software Engineer · OSBAY** | Owned AI-powered lead discovery and automation, optimizing reliability, token efficiency and architecture. |
+| **Former Technical Lead · Hysan Education** | Led a multidisciplinary team delivering education management software across five or more campuses. |
+
+## 04 / Project arcade
+
+<div align="center">
+<a href="./case-studies/resource-efficient-lms.md"><img src="./assets/case-lms.svg" alt="Resource-efficient learning platform" width="49%"/></a>
+<a href="./case-studies/reliable-agentic-automation.md"><img src="./assets/case-agentic.svg" alt="Reliable agentic automation" width="49%"/></a>
+</div>
+
+| Project | Explore |
+| :--- | :--- |
+| **Brady's Scraper** · Adaptive lead research | [Repository](https://github.com/BradyTun/Agentic-Lead-Scraper) |
+| **Ollama Copilot** · Local LLM streaming | [Repository](https://github.com/BradyTun/Ollama-Copilot) |
+| **Let's Tech Planning** · Multi-role workflows | [Repository](https://github.com/BradyTun/Let-s-Tech-Project-Planning-App) |
+| **Skincare Recommendation** · Deterministic logic | [Repository](https://github.com/BradyTun/Skincare-Recommendation-System) |
+| **YellowByte Commerce** · Retry-safe checkout | [Repository](https://github.com/BradyTun/e-commerce-Yellow-Byte) |
+| **E-commerce Platform** · Transactional orders | [Repository](https://github.com/BradyTun/E-commerce-Demo) |
+
+<details>
+<summary>All ten engineering case studies</summary>
 
 | Case study | Engineering focus |
 | :--- | :--- |
@@ -58,11 +74,12 @@ A closer look at the decisions, trade-offs and operational practices behind my p
 | [09 · Sabai Job](./case-studies/cross-border-recruitment.md) | Marketplace product engineering and technical direction |
 | [10 · Hysan Education](./case-studies/multi-campus-education.md) | Requirements refinement, team leadership and multi-campus delivery |
 
-The studies distinguish implemented practices from proposed improvements and use simplified architecture diagrams. Confidential implementation details and unverified performance figures are intentionally omitted.
+Case studies distinguish implemented practices from proposed improvements. Confidential implementation details and unverified performance figures are omitted.
 
-## Selected public work
+</details>
 
-<img src="./assets/public-work.svg" alt="Five selected projects: Ollama Copilot, Let's Tech Project Planning App, Sage &amp; Glow, YellowByte Commerce and E-commerce Platform" width="100%"/>
+<details>
+<summary>Detailed public project notes</summary>
 
 | Project | Engineering focus | Case study |
 | :--- | :--- | :--- |
@@ -72,31 +89,24 @@ The studies distinguish implemented practices from proposed improvements and use
 | [YellowByte Commerce](https://github.com/BradyTun/e-commerce-Yellow-Byte) | Full-stack commerce, idempotent checkout, operational admin and deployment assets | [Read](./case-studies/rapid-agentic-commerce.md) |
 | [E-commerce Platform](https://github.com/BradyTun/E-commerce-Demo) | Full-stack commerce, transactional orders, sales reporting and documented verification | [Read](./case-studies/rapid-agentic-commerce.md) |
 
-**Rapid agentic engineering:** I built two full-stack e-commerce platforms with AI coding agents in under an hour (author-reported development time). Both include substantial customer and administrator workflows, documented setup and verification. See the [comparative case study](./case-studies/rapid-agentic-commerce.md) for test evidence, scope and remaining production requirements.
-
-Some commercial projects are private; the repositories above represent selected public work and experiments.
-
-<details>
-<summary><strong>Tools and technologies</strong></summary>
-
-**Languages:** TypeScript, JavaScript, Python, Go, SQL  
-**Applications:** React, Next.js, Node.js, Express, Django, FastAPI  
-**Data & infrastructure:** PostgreSQL, SQLite, Redis, Docker, Linux, Git, CI/CD
+Two full-stack e-commerce platforms built with AI coding agents in under an hour (author-reported). [Comparative case study](./case-studies/rapid-agentic-commerce.md) covers verification, scope and remaining production requirements. Some commercial projects are private.
 
 </details>
 
----
+## 05 / Now loading
 
-### How I approach engineering
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=17&amp;pause=1500&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=550&amp;lines=Building+agentic+systems...;Designing+reliable+software...;Turning+ideas+into+products..." alt="Building agentic systems, designing reliable software and turning ideas into products"/>
+</div>
 
-> Start with the problem. Choose the simplest architecture that meets the requirements. Measure before optimizing. Build for failure, and keep ownership beyond deployment.
+> Start with the problem. Measure before optimizing. Build for failure. Own the outcome.
 
-**Currently open to full-time remote software engineering opportunities with international teams.**
+**Open to full-time remote software engineering opportunities with international teams.**
 
-<a href="mailto:kyawkokotun888@gmail.com"><img src="./assets/availability.svg" alt="Open to meaningful engineering work: let's connect" width="100%"/></a>
+<a href="mailto:kyawkokotun888@gmail.com"><img src="./assets/availability.svg" width="100%" alt="Open to meaningful engineering work"/></a>
 
 <div align="center">
 
-[Explore my portfolio](https://kyawkokotun.com) &nbsp;·&nbsp; [Get in touch](mailto:kyawkokotun888@gmail.com)
+[Explore portfolio](https://kyawkokotun.com) · [Get in touch](mailto:kyawkokotun888@gmail.com)
 
 </div>
