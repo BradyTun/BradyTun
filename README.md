@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/pixel-hero-v2.svg" width="100%" alt="Brady — software engineer, founder and product builder. Available for remote work."/>
+<img src="./assets/studio-hero-v3.svg" width="100%" alt="Brady in a purple hoodie, working at his laptop in a pixel-art night studio. Available for remote work."/>
 
 [Portfolio](https://kyawkokotun.com) · [LinkedIn](https://www.linkedin.com/in/kyawkokotun/) · [Let's Tech Club](https://letstechclub.com) · [Email](mailto:kyawkokotun888@gmail.com)
 
@@ -16,7 +16,7 @@ An agent that chooses its next research action based on earlier outcomes. Approv
 
 ## 02 / Engineering toolkit
 
-<img src="./assets/engineering-focus.svg" width="100%" alt="Agentic AI, architecture, production engineering and product engineering"/>
+<img src="./assets/skill-run-v3.svg" width="100%" alt="Animated hoodie developer running through AI, API, database and shipping checkpoints"/>
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=ts,js,py,go,react,nextjs,nodejs,django,fastapi,postgres,redis,docker,linux,git&amp;perline=7" alt="Languages, application frameworks and infrastructure"/>
@@ -43,6 +43,8 @@ An agent that chooses its next research action based on earlier outcomes. Approv
 | **Former Technical Lead · Hysan Education** | Led a multidisciplinary team delivering education management software across five or more campuses. |
 
 ## 04 / Project arcade
+
+<img src="./assets/project-jump-v3.svg" width="100%" alt="Animated pixel developer jumping across idea, build, test and ship platforms"/>
 
 <div align="center">
 <a href="./case-studies/resource-efficient-lms.md"><img src="./assets/case-lms.svg" alt="Resource-efficient learning platform" width="49%"/></a>
@@ -93,7 +95,7 @@ Two full-stack e-commerce platforms built with AI coding agents in under an hour
 
 </details>
 
-## 05 / Now loading
+## 05 / Next mission
 
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=17&amp;pause=1500&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=550&amp;lines=Building+agentic+systems...;Designing+reliable+software...;Turning+ideas+into+products..." alt="Building agentic systems, designing reliable software and turning ideas into products"/>
@@ -103,7 +105,7 @@ Two full-stack e-commerce platforms built with AI coding agents in under an hour
 
 **Open to full-time remote software engineering opportunities with international teams.**
 
-<a href="mailto:kyawkokotun888@gmail.com"><img src="./assets/availability.svg" width="100%" alt="Open to meaningful engineering work"/></a>
+<a href="mailto:kyawkokotun888@gmail.com"><img src="./assets/save-point-v3.svg" width="100%" alt="Animated save point: open to meaningful engineering work"/></a>
 
 <div align="center">
 
