@@ -6,13 +6,19 @@
 
 </div>
 
-## 01 / Latest build
+## 01 / Latest builds
 
 <a href="https://github.com/BradyTun/Agentic-Lead-Scraper"><img src="./assets/scraper-feature-v3.svg" width="100%" alt="My AI-powered Leads Discovery Agent — adaptive B2B lead research workspace"/></a>
 
 An agent that chooses its next research action based on earlier outcomes. Approved customer profiles, evidence-backed qualification, model selection, campaign budgets and traceable decisions.
 
 [Explore repository →](https://github.com/BradyTun/Agentic-Lead-Scraper) · [Architecture →](https://github.com/BradyTun/Agentic-Lead-Scraper/blob/main/ARCHITECTURE.md)
+
+<a href="https://github.com/BradyTun/AI-MindMapper"><img src="./assets/mindmapper-feature-v1.svg" width="100%" alt="AI MindMapper — Brady Maps visual mind-mapping workspace"/></a>
+
+A visual workspace for organizing ideas into colorful, editable mind maps, with automatic layouts, persistent autosave, and JSON or PNG export.
+
+[Explore repository →](https://github.com/BradyTun/AI-MindMapper) · [Live app →](https://brady-maps.vercel.app)
 
 ## 02 / Engineering toolkit
 
