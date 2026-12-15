@@ -44,7 +44,7 @@ An agent that chooses its next research action based on earlier outcomes. Approv
 
 ## 04 / Project arcade
 
-<img src="./assets/project-discovery-flight-v5.svg" width="100%" alt="Brady piloting a foreground plane through six scrolling project landmarks, with project names in a separate flight log"/>
+<img src="./assets/project-discovery-flight-v6.svg" width="100%" alt="Brady piloting a foreground plane through six scrolling project landmarks, with project names in a separate flight log"/>
 
 <div align="center">
 <a href="./case-studies/resource-efficient-lms.md"><img src="./assets/case-lms.svg" alt="Resource-efficient learning platform" width="49%"/></a>
@@ -58,7 +58,7 @@ An agent that chooses its next research action based on earlier outcomes. Approv
 | **Let's Tech Planning** · Multi-role workflows | [Repository](https://github.com/BradyTun/Let-s-Tech-Project-Planning-App) |
 | **Skincare Recommendation** · Deterministic logic | [Repository](https://github.com/BradyTun/Skincare-Recommendation-System) |
 | **YellowByte Commerce** · Retry-safe checkout | [Repository](https://github.com/BradyTun/e-commerce-Yellow-Byte) |
-| **E-commerce Platform** · Transactional orders | [Repository](https://github.com/BradyTun/E-commerce-Demo) |
+| **AI MindMapper** · Prompt-to-mind-map generation | [Repository](https://github.com/BradyTun/AI-MindMapper) |
 
 <details>
 <summary>All ten engineering case studies</summary>
@@ -89,7 +89,7 @@ Case studies distinguish implemented practices from proposed improvements. Confi
 | [Let's Tech Project Planning App](https://github.com/BradyTun/Let-s-Tech-Project-Planning-App) | Multi-role workflows, program management and documented APIs | [Read](./case-studies/project-planning-platform.md) |
 | [Skincare Recommendation System](https://github.com/BradyTun/Skincare-Recommendation-System) | Teaching demo presented to my students at Let's Tech Club, showcasing deterministic recommendation logic, shared contracts and isolated business logic | [Read](./case-studies/deterministic-recommendation-engine.md) |
 | [YellowByte Commerce](https://github.com/BradyTun/e-commerce-Yellow-Byte) | Full-stack commerce, idempotent checkout, operational admin and deployment assets | [Read](./case-studies/rapid-agentic-commerce.md) |
-| [E-commerce Platform](https://github.com/BradyTun/E-commerce-Demo) | Full-stack commerce, transactional orders, sales reporting and documented verification | [Read](./case-studies/rapid-agentic-commerce.md) |
+| [AI MindMapper](https://github.com/BradyTun/AI-MindMapper) | Turn text prompts into visual mind maps | — |
 
 Two full-stack e-commerce platforms built with AI coding agents in under an hour (author-reported). [Comparative case study](./case-studies/rapid-agentic-commerce.md) covers verification, scope and remaining production requirements. Some commercial projects are private.
 
